@@ -1,9 +1,9 @@
 class Car6{
-    void drive(){
-        System.out.println("Car is used to drive");
+    void work(){
+        System.out.println("Car is used to work");
     }
     public static void main(String[] args){
         Car6 c = new Car6();
-        c.drive();
+        c.work();
     }
 }
